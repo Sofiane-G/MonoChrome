@@ -1,0 +1,46 @@
+.section-bg-2{
+    background-image:url(asset/bg-image-2.png);
+    background-size:cover;
+    background-repeat:no-repeat;
+}
+
+.section-hero{
+    background-image:url("asset/bg-image-hero.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+
+.white{
+    color: white;
+}
+
+.logo-white{
+    text-align: center;
+}
+
+footer{
+    background-color: black;
+    font-weight: bold;
+}
+
+.conteur{
+    color:black;text-decoration:none;
+}
+
+.nav-d{
+    text-align: right;
+}
+
+.gras{
+    font-weight: bold;
+    color: black;
+}
+
+.centrer{
+    text-align: center;
+}
+
+.position-d{
+    background-position: right;
+}
