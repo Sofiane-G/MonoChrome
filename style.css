@@ -1,3 +1,10 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size: rubik;
+}
+
 .section-bg-2{
     background-image:url(asset/bg-image-2.png);
     background-size:cover;
@@ -11,9 +18,16 @@
     height: 100vh;
 }
 
+.btn{
+    background-color: #353434;
+    border-radius: 4px;
+    padding: 10px 40px;
+    margin-block: 10px;
+}
 .white{
     color: white;
 }
+
 
 .logo-white{
     text-align: center;
@@ -43,4 +57,54 @@ footer{
 
 .position-d{
     background-position: right;
+}
+/* FlexBox */
+.flex{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.space-between{
+    justify-content: space-between;
+}
+
+.gap-8{
+    gap: 20px;
+}
+
+.align-center{
+    align-items: center;
+}
+
+.justify-center{
+    justify-content: center;
+}
+
+.push-bot{
+    margin-bottom: 10px;
+}
+
+/*texte*/
+a{
+    text-decoration: none;
+}
+
+.black{
+    color: black;
+}
+
+/* margin et padding */
+
+.p-40{
+    padding: 40px;
+}
+
+/* taille */
+
+.w-40{
+    width: 40%;
+}
+
+.w-30{
+    width: 30%;
 }
