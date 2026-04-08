@@ -55,7 +55,8 @@ footer{
 }
 
 .conteur{
-    color:black;text-decoration:none;
+    color:black;
+    text-decoration:none;
 }
 
 .nav-d{
@@ -165,6 +166,10 @@ a{
 
 /* taille */
 
+.w-45{
+    width: 45%;
+}
+
 .w-40{
     width: 40%;
 }
@@ -192,5 +197,3 @@ a{
 .lessismoreheight{
     height: 80vh;
 }
-
-text
